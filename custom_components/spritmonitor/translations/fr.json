@@ -1,0 +1,90 @@
+{
+  "title": "Spritmonitor⛽",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configuration de Spritmonitor",
+        "description": "Entrez les identifiants de votre véhicule sur Spritmonitor.",
+        "data": {
+          "vehicle_id": "ID du véhicule",
+          "app_token": "Jeton d'application (App Token)",
+          "bearer_token": "Jeton porteur (Bearer Token)",
+          "update_interval": "Intervalle de mise à jour (heures)",
+          "vehicle_type": "Type de véhicule",
+          "currency": "Symbole de la devise (ex: $, €)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "brand_model": { "name": "Marque et modèle" },
+      "license_plate": { "name": "Plaque d'immatriculation" },
+      "total_distance": { "name": "Distance totale parcourue" },
+      "last_refuel_date": { "name": "Date de la dernière recharge/plein" },
+      "last_refuel_odometer": { "name": "Odomètre de la dernière recharge/plein" },
+      "last_refuel_trip": { "name": "Distance du dernier trajet" },
+      "last_refuel_cost": { "name": "Coût de la dernière recharge/plein" },
+      "last_refuel_type": { "name": "Type de la dernière recharge/plein" },
+      "last_refuel_location": { "name": "Lieu de la dernière recharge/plein" },
+      "last_refuel_country": { "name": "Pays de la dernière recharge/plein" },
+      "ranking_position": { "name": "Position au classement" },
+      "ranking_total": { "name": "Total au classement" },
+      "ranking_min_consumption": { "name": "Meilleure consommation du classement" },
+      "ranking_avg_consumption": { "name": "Consommation moyenne du classement" },
+      "next_service_km": { "name": "Prochain entretien (km)" },
+      "next_service_note": { "name": "Note du prochain entretien" },
+      "next_service_date": { "name": "Date du prochain entretien" },
+      "km_to_next_service": { "name": "Kilomètres avant le prochain entretien" },
+      "fuel_capacity": { "name": "Capacité du réservoir" },
+      "total_fuel": { "name": "Carburant total consommé" },
+      "avg_consumption": { "name": "Consommation moyenne" },
+      "last_refuel_quantity": { "name": "Quantité du dernier plein" },
+      "last_refuel_bc_quantity": { "name": "Quantité ODB du dernier plein" },
+      "last_refuel_price_per_liter": { "name": "Prix au litre du dernier plein" },
+      "last_refuel_consumption": { "name": "Consommation du dernier plein" },
+      "fuel_level_estimate": { "name": "Niveau de carburant estimé" },
+      "range_estimate": { "name": "Autonomie estimée" },
+      "battery_capacity": { "name": "Capacité de la batterie" },
+      "total_energy_charged": { "name": "Énergie totale chargée" },
+      "avg_energy_consumption": { "name": "Consommation d'énergie moyenne" },
+      "last_charge_energy": { "name": "Énergie de la dernière charge" },
+      "last_charge_bc_quantity": { "name": "Quantité ODB de la dernière charge" },
+      "last_charge_price_per_kwh": { "name": "Prix par kWh de la dernière charge" },
+      "last_charge_consumption": { "name": "Consommation de la dernière charge" },
+      "full_battery_range_estimate": { "name": "Autonomie estimée batterie pleine" },
+      "consumption_trend": { "name": "Tendance de consommation" },
+      "consumption_consistency": { "name": "Régularité de la consommation" },
+      "avg_refuel_quantity": { "name": "Quantité moyenne de charge/plein" },
+      "avg_days_between_refuels": { "name": "Moyenne de jours entre charges/pleins" },
+      "price_variability": { "name": "Variabilité des prix" },
+      "eco_driving_index": { "name": "Indice d'éco-conduite" },
+      "cost_per_distance": { "name": "Coût par distance" },
+      "consumption_trend_fuel": { "name": "Tendance de consommation (Carburant)" },
+      "consumption_consistency_fuel": { "name": "Régularité de la consommation (Carburant)" },
+      "avg_refuel_quantity_fuel": { "name": "Quantité moyenne de plein" },
+      "avg_days_between_refuels_fuel": { "name": "Moyenne de jours entre pleins" },
+      "price_variability_fuel": { "name": "Variabilité des prix (Carburant)" },
+      "eco_driving_index_fuel": { "name": "Indice d'éco-conduite (Carburant)" },
+      "cost_per_distance_fuel": { "name": "Coût par distance (Carburant)" },
+      "consumption_trend_electric": { "name": "Tendance de consommation (Électrique)" },
+      "consumption_consistency_electric": { "name": "Régularité de la consommation (Électrique)" },
+      "avg_refuel_quantity_electric": { "name": "Quantité moyenne de charge" },
+      "avg_days_between_refuels_electric": { "name": "Moyenne de jours entre charges" },
+      "price_variability_electric": { "name": "Variabilité des prix (Électrique)" },
+      "eco_driving_index_electric": { "name": "Indice d'éco-conduite (Électrique)" },
+      "cost_per_distance_electric": { "name": "Coût par distance (Électrique)" },
+      "monthly_energy_charged": { "name": "Énergie chargée ce mois-ci" },
+      "efficiency_per_distance": { "name": "Efficacité électrique moyenne" }
+    }
+  },
+  "selector": {
+    "vehicle_type": {
+      "options": {
+        "combustion": "Combustion",
+        "electric": "Électrique",
+        "phev": "Hybride Rechargeable (PHEV)"
+      }
+    }
+  }
+}
